@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-GOV-004
 title: "B00 review checklist"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: high
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / GOVERNANCE</sub>
 
 # B00 review checklist
+
+`ORB-GOV-004` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N0](https://img.shields.io/badge/Level-N0-blue) ![Criticality: High](https://img.shields.io/badge/Criticality-High-red)
+
+**Status:** Draft · **Level:** N0 · **Criticality:** High
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| Governance | Engineering | Pending |
+
+---
 
 - [ ] Confirm vessel speeds, river/ocean conditions, collision-warning responsibilities and user interactions.
 - [ ] Confirm intended use as **supplementary** alert; not substitute for human lookout or maritime navigation systems.

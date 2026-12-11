@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-HW-003
 title: "Preliminary bill of materials (BOM)"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: high
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / HARDWARE</sub>
 
 # Preliminary bill of materials (BOM)
+
+`ORB-HW-003` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N2](https://img.shields.io/badge/Level-N2-blue) ![Criticality: High](https://img.shields.io/badge/Criticality-High-red)
+
+**Status:** Draft · **Level:** N2 · **Criticality:** High
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| Hardware | Engineering | Pending |
+
+---
 
 ## Purchasing rule
 **Quantities are provisional for two equivalent bench prototypes**, excluding shipping, customs, taxes and spares unless specified. Prices are intentionally **TBD**, not unverifiable online quotes. See [CSV](BOM.csv) and [purchase review](PURCHASE_REVIEW.md). Do not buy cells/chargers or transmit RF until safety and regulatory review.
