@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-SYS-004
 title: "System architecture (SAD)"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: high
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / SYSTEM</sub>
 
 # System architecture (SAD)
+
+`ORB-SYS-004` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N1](https://img.shields.io/badge/Level-N1-blue) ![Criticality: High](https://img.shields.io/badge/Criticality-High-red)
+
+**Status:** Draft · **Level:** N1 · **Criticality:** High
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| System | Engineering | Pending |
+
+---
 
 ## Functional chain
 `GNSS MAX-M10S -> timestamped position/SOG/COG -> STM32U083 -> radio SX1262 candidate (+22 dBm native) -> direct peers`.

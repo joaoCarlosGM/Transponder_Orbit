@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-HW-002
 title: "Component selection study"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: high
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / HARDWARE</sub>
 
 # Component selection study
+
+`ORB-HW-002` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N2](https://img.shields.io/badge/Level-N2-blue) ![Criticality: High](https://img.shields.io/badge/Criticality-High-red)
+
+**Status:** Draft · **Level:** N2 · **Criticality:** High
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| Hardware | Engineering | Pending |
+
+---
 
 ## Selection matrix (draft)
 | Function | Preferred candidate | Alternative | Why | Decision |

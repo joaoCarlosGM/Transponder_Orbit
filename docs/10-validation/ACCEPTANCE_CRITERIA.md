@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-VAL-006
 title: "Acceptance criteria"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: medium
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / VALIDATION</sub>
 
 # Acceptance criteria
+
+`ORB-VAL-006` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N4](https://img.shields.io/badge/Level-N4-blue) ![Criticality: Medium](https://img.shields.io/badge/Criticality-Medium-gray)
+
+**Status:** Draft · **Level:** N4 · **Criticality:** Medium
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| Validation | Engineering | Pending |
+
+---
 
 **Planned specification — not yet implemented or verified.**
 

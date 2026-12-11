@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-PWR-003
 title: "Solar charging"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: medium
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / ENERGY</sub>
 
 # Solar charging
+
+`ORB-PWR-003` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N2](https://img.shields.io/badge/Level-N2-blue) ![Criticality: Medium](https://img.shields.io/badge/Criticality-Medium-gray)
+
+**Status:** Draft · **Level:** N2 · **Criticality:** Medium
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| Energy | Engineering | Pending |
+
+---
 
 **Planned specification — not yet implemented or verified.**
 

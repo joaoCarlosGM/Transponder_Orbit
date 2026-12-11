@@ -1,4 +1,4 @@
----
+<!--
 id: ORB-SYS-003
 title: "System requirements (SyRS)"
 version: 0.1.0
@@ -9,9 +9,23 @@ baseline: B00
 criticality: high
 author: engineering
 reviewer: pending
----
+-->
+
+<sub>TRANSPONDER ORBIT / SYSTEM</sub>
 
 # System requirements (SyRS)
+
+`ORB-SYS-003` · `REV 0.1.0` · `B00`
+
+![Status: Draft](https://img.shields.io/badge/Status-Draft-gray) ![Level: N1](https://img.shields.io/badge/Level-N1-blue) ![Criticality: High](https://img.shields.io/badge/Criticality-High-red)
+
+**Status:** Draft · **Level:** N1 · **Criticality:** High
+
+| Subsystem | Author | Reviewer |
+| :--- | :--- | :--- |
+| System | Engineering | Pending |
+
+---
 
 Each value below is provisional until SRR. Priority: M=must, S=should. Verification T=test, A=analysis, I=inspection.
 
