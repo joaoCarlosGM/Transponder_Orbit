@@ -1,0 +1,18 @@
+item_id,category,description,part_number_candidate,qty_two_nodes,priority,approval,unit_price_brl,source_url,notes
+BOM-001,GNSS,GNSS breakout with PPS,MAX-M10S,2,high,REVIEW,,,Need breakout not bare IC
+BOM-002,GNSS,GNSS antennas,1575.42 MHz compatible,2,high,REVIEW,,,Check active antenna bias
+BOM-003,ORIENTATION,9-axis fused IMU breakout,BNO085,2,high,REVIEW,,,Check authenticity and calibration
+BOM-004,MCU,MCU evaluation boards,STM32U083,2,high,REVIEW,,,May need alternate carrier
+BOM-005,RF,SX1262 +22 dBm 915 MHz module,SX1262,2,high,REVIEW,,,No external PA at B00
+BOM-006,RF,915 MHz tuned vertical antennas ~3 dBi,50-ohm,2,high,REVIEW,,,Check VSWR and EIRP
+BOM-007,RF,SMA/U.FL coax cables adapters,50-ohm,2,high,REVIEW,,,Inspect connector match
+BOM-008,POWER,Current-limited lab PSU,lab unit,1,high,REVIEW,,,Use existing equipment if available
+BOM-009,POWER,Current measurement instrument,INA226 or power profiler,2,high,REVIEW,,,Handle TX peak bursts
+BOM-010,POWER,Protected single-cell battery system,18650 protection,2,medium,HOLD,,,Review safety before purchasing
+BOM-011,POWER,Qualified chemistry-specific charger,Li-ion charger,2,medium,HOLD,,,Requires protection controls
+BOM-012,POWER,Low-Iq regulator breakout,3.3V regulator,2,medium,REVIEW,,,Measure quiescent current
+BOM-013,HMI,LED buzzer buttons kit,prototype HMI,2,medium,REVIEW,,,Not certified collision warning
+BOM-014,MECHANICAL,Prototype enclosures,weather resistant,2,medium,REVIEW,,,Real IP rating must be tested
+BOM-015,MECHANICAL,Mount brackets and seals,marine mount kit,2,medium,REVIEW,,,Compass clearances
+BOM-016,RF,OPTIONAL amplified 30 dBm module,SX1262 plus PA,2,low,HOLD,,,Regulatory and heat review
+BOM-017,POWER,OPTIONAL solar charger and panel,solar charger,2,low,HOLD,,,Charge profile TBD
